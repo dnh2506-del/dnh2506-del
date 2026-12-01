@@ -1,161 +1,165 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 245" width="900" height="245">
+<svg width="900" height="240" viewBox="0 0 900 240" xmlns="http://w3.org">
   <defs>
-    <linearGradient id="oceanBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#091124"/>
-      <stop offset="48%" stop-color="#132245"/>
-      <stop offset="82%" stop-color="#1c1938"/>
-      <stop offset="100%" stop-color="#0a1226"/>
+    <!-- Nền chuyển sắc Biển Đêm - Cực Quang Tím Lam -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071124"/>
+      <stop offset="45%" stop-color="#0f2142"/>
+      <stop offset="80%" stop-color="#1d183b"/>
+      <stop offset="100%" stop-color="#0b1326"/>
     </linearGradient>
-    <radialGradient id="bellCyan" cx="45%" cy="32%" r="65%">
-      <stop offset="0%" stop-color="#e0ffff" stop-opacity="0.95"/>
-      <stop offset="40%" stop-color="#64dfdf" stop-opacity="0.72"/>
-      <stop offset="78%" stop-color="#5e60ce" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#c77dff" stop-opacity="0.06"/>
+
+    <!-- Ánh sáng sứa Xanh Ngọc -->
+    <radialGradient id="cyanBell" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#64dfdf" stop-opacity="0.75"/>
+      <stop offset="75%" stop-color="#3a86ff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3a86ff" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="bellPink" cx="45%" cy="35%" r="65%">
-      <stop offset="0%" stop-color="#fff0fc" stop-opacity="0.92"/>
-      <stop offset="42%" stop-color="#d896ff" stop-opacity="0.65"/>
-      <stop offset="80%" stop-color="#64dfdf" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#16264c" stop-opacity="0.05"/>
+
+    <!-- Ánh sáng sứa Hồng Tím Ngọc Trai -->
+    <radialGradient id="pinkBell" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#e0aaff" stop-opacity="0.75"/>
+      <stop offset="75%" stop-color="#9d4edd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#9d4edd" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="tentacleCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+
+    <!-- Chuyển sắc xúc tu -->
+    <linearGradient id="tentacleCyan" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#80ffdb" stop-opacity="0.85"/>
-      <stop offset="55%" stop-color="#c77dff" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#f3c4fb" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#c77dff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#64dfdf" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="tentaclePink" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f3c4fb" stop-opacity="0.82"/>
-      <stop offset="60%" stop-color="#64dfdf" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#64dfdf" stop-opacity="0.03"/>
+
+    <linearGradient id="tentaclePink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f3c4fb" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#72efdd" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e0aaff" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="titlePearl" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e8f5ff"/>
-      <stop offset="50%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#dbeafe"/>
-    </linearGradient>
-    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="8" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
-    <filter id="ambientBlur" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="38"/>
-    </filter>
-    <clipPath id="clipBanner">
-      <rect width="900" height="245" rx="18"/>
-    </clipPath>
   </defs>
 
-  <g clip-path="url(#clipBanner)">
-    <rect width="900" height="245" fill="url(#oceanBg)"/>
+  <!-- Khung nền bo góc -->
+  <rect width="900" height="240" rx="16" fill="url(#bgGrad)"/>
+  <rect x="0.5" y="0.5" width="899" height="239" rx="15.5" fill="none" stroke="#64dfdf" stroke-opacity="0.22" stroke-width="1"/>
 
-    <!-- Ambient Bioluminescent Depth Halos -->
-    <ellipse cx="140" cy="105" rx="150" ry="110" fill="#64dfdf" opacity="0.14" filter="url(#ambientBlur)">
-      <animate attributeName="opacity" values="0.11;0.19;0.11" dur="9s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="695" cy="115" rx="200" ry="125" fill="#c77dff" opacity="0.16" filter="url(#ambientBlur)">
-      <animate attributeName="opacity" values="0.12;0.22;0.12" dur="11s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="440" cy="40" rx="190" ry="85" fill="#48bfe3" opacity="0.10" filter="url(#ambientBlur)"/>
-
-    <!-- Floating Bioluminescent Stardust Motes -->
-    <g fill="#c8f7ff">
-      <circle cx="88" cy="48" r="1.4" opacity="0.65"><animate attributeName="cy" values="54;36;54" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.8;0.2" dur="4s" repeatCount="indefinite"/></circle>
-      <circle cx="220" cy="195" r="1.1" opacity="0.5"><animate attributeName="cy" values="202;182;202" dur="8s" repeatCount="indefinite"/></circle>
-      <circle cx="315" cy="52" r="1.2" opacity="0.5"><animate attributeName="opacity" values="0.7;0.15;0.7" dur="5s" repeatCount="indefinite"/></circle>
-      <circle cx="535" cy="192" r="1.3" opacity="0.55"><animate attributeName="cy" values="198;178;198" dur="9s" repeatCount="indefinite"/></circle>
-      <circle cx="595" cy="58" r="1.5" opacity="0.6"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.5s" repeatCount="indefinite"/></circle>
-      <circle cx="795" cy="195" r="1.2" opacity="0.5"><animate attributeName="opacity" values="0.75;0.2;0.75" dur="5.5s" repeatCount="indefinite"/></circle>
-      <circle cx="860" cy="70" r="1.1" opacity="0.55"/>
-    </g>
-
-    <!-- LEFT JELLYFISH (Floating & Undulating Tentacles) -->
-    <g transform="translate(110, 75) rotate(-26)">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; 6,-11; 0,0" dur="6.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
-        <!-- Flowing Tentacles -->
-        <path d="M-16 14 C-12 52, 8 76, -6 122" fill="none" stroke="url(#tentacleCyan)" stroke-width="2.2" stroke-linecap="round">
-          <animate attributeName="d" values="M-16 14 C-12 52, 8 76, -6 122; M-16 14 C-24 54, -4 80, 10 120; M-16 14 C-12 52, 8 76, -6 122" dur="5.2s" repeatCount="indefinite"/>
-        </path>
-        <path d="M-5 16 C6 58, -14 92, 4 142" fill="none" stroke="url(#tentaclePink)" stroke-width="3.2" stroke-linecap="round" opacity="0.85">
-          <animate attributeName="d" values="M-5 16 C6 58, -14 92, 4 142; M-5 16 C-14 60, 12 94, -8 140; M-5 16 C6 58, -14 92, 4 142" dur="6s" repeatCount="indefinite"/>
-        </path>
-        <path d="M7 15 C18 54, -2 88, 16 135" fill="none" stroke="url(#tentacleCyan)" stroke-width="2.6" stroke-linecap="round">
-          <animate attributeName="d" values="M7 15 C18 54, -2 88, 16 135; M7 15 C-4 56, 20 86, 2 133; M7 15 C18 54, -2 88, 16 135" dur="5.6s" repeatCount="indefinite"/>
-        </path>
-        <path d="M17 13 C26 48, 12 78, 24 116" fill="none" stroke="url(#tentaclePink)" stroke-width="1.5" stroke-linecap="round" opacity="0.75">
-          <animate attributeName="d" values="M17 13 C26 48, 12 78, 24 116; M17 13 C8 50, 28 76, 14 114; M17 13 C26 48, 12 78, 24 116" dur="4.8s" repeatCount="indefinite"/>
-        </path>
-        <!-- Translucent Glowing Bell -->
-        <path d="M-30 10 C-30 -24, 30 -24, 30 10 C20 18, 10 12, 0 16 C-10 12, -20 18, -30 10 Z" fill="url(#bellCyan)" filter="url(#glowSoft)"/>
-        <path d="M-21 4 C-18 -14, 18 -14, 21 4" fill="none" stroke="#e0ffff" stroke-width="1.2" opacity="0.7"/>
-        <ellipse cx="0" cy="-2" rx="11" ry="6" fill="#ffffff" opacity="0.45"/>
-      </g>
-    </g>
-
-    <!-- RIGHT HERO JELLYFISH (Large Bioluminescent) -->
-    <g transform="translate(685, 80) rotate(-32)">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; -5,-13; 0,0" dur="7.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
-        <!-- Silk Oral Arms & Tentacles -->
-        <path d="M-24 18 C-14 68, 14 102, -8 165" fill="none" stroke="url(#tentacleCyan)" stroke-width="2.4" stroke-linecap="round">
-          <animate attributeName="d" values="M-24 18 C-14 68, 14 102, -8 165; M-24 18 C-34 72, -6 106, 14 162; M-24 18 C-14 68, 14 102, -8 165" dur="6.2s" repeatCount="indefinite"/>
-        </path>
-        <path d="M-10 21 C8 76, -18 118, 8 184" fill="none" stroke="url(#tentaclePink)" stroke-width="4.2" stroke-linecap="round" opacity="0.88">
-          <animate attributeName="d" values="M-10 21 C8 76, -18 118, 8 184; M-10 21 C-20 78, 16 122, -12 180; M-10 21 C8 76, -18 118, 8 184" dur="7s" repeatCount="indefinite"/>
-        </path>
-        <path d="M6 21 C24 74, -4 114, 22 178" fill="none" stroke="url(#tentacleCyan)" stroke-width="3.6" stroke-linecap="round" opacity="0.82">
-          <animate attributeName="d" values="M6 21 C24 74, -4 114, 22 178; M6 21 C-8 76, 28 112, 2 175; M6 21 C24 74, -4 114, 22 178" dur="6.6s" repeatCount="indefinite"/>
-        </path>
-        <path d="M20 18 C34 64, 12 98, 32 152" fill="none" stroke="url(#tentaclePink)" stroke-width="2" stroke-linecap="round" opacity="0.72">
-          <animate attributeName="d" values="M20 18 C34 64, 12 98, 32 152; M20 18 C10 66, 36 96, 16 149; M20 18 C34 64, 12 98, 32 152" dur="5.8s" repeatCount="indefinite"/>
-        </path>
-        <path d="M0 22 C-6 62, 12 95, -2 146" fill="none" stroke="#ffffff" stroke-width="1.1" stroke-linecap="round" opacity="0.45">
-          <animate attributeName="d" values="M0 22 C-6 62, 12 95, -2 146; M0 22 C12 64, -10 95, 8 144; M0 22 C-6 62, 12 95, -2 146" dur="5.4s" repeatCount="indefinite"/>
-        </path>
-        <!-- Translucent Bell -->
-        <path d="M-40 14 C-40 -32, 40 -32, 40 14 C27 24, 14 16, 0 22 C-14 16, -27 24, -40 14 Z" fill="url(#bellCyan)" filter="url(#glowSoft)"/>
-        <path d="M-28 6 C-24 -18, 24 -18, 28 6" fill="none" stroke="#e0ffff" stroke-width="1.4" opacity="0.78"/>
-        <ellipse cx="-4" cy="-3" rx="15" ry="8" fill="#ffffff" opacity="0.48"/>
-      </g>
-    </g>
-
-    <!-- SMALL DISTANT JELLYFISH 1 -->
-    <g transform="translate(808, 62) rotate(-30) scale(0.55)" opacity="0.82">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; 4,-12; 0,0" dur="5.9s" repeatCount="indefinite"/>
-        <path d="M-10 14 C-4 48, 12 72, -4 112" fill="none" stroke="url(#tentaclePink)" stroke-width="2.5" stroke-linecap="round">
-          <animate attributeName="d" values="M-10 14 C-4 48, 12 72, -4 112; M-10 14 C-18 50, -2 74, 10 110; M-10 14 C-4 48, 12 72, -4 112" dur="4.8s" repeatCount="indefinite"/>
-        </path>
-        <path d="M8 14 C18 46, -2 74, 14 108" fill="none" stroke="url(#tentacleCyan)" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M-28 10 C-28 -22, 28 -22, 28 10 C18 16, 8 11, 0 15 C-8 11, -18 16, -28 10 Z" fill="url(#bellPink)" filter="url(#glowSoft)"/>
-      </g>
-    </g>
-
-    <!-- SMALL DISTANT JELLYFISH 2 -->
-    <g transform="translate(862, 165) rotate(-22) scale(0.52)" opacity="0.72">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; -4,-10; 0,0" dur="6.4s" repeatCount="indefinite"/>
-        <path d="M-8 14 C2 48, -12 76, 4 110" fill="none" stroke="url(#tentacleCyan)" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M8 14 C16 44, 0 70, 12 104" fill="none" stroke="url(#tentaclePink)" stroke-width="2.0" stroke-linecap="round"/>
-        <path d="M-28 10 C-28 -22, 28 -22, 28 10 C18 16, 8 11, 0 15 C-8 11, -18 16, -28 10 Z" fill="url(#bellCyan)" filter="url(#glowSoft)"/>
-      </g>
-    </g>
-
-    <!-- SMALL DISTANT JELLYFISH 3 (Mid-Right Background) -->
-    <g transform="translate(585, 168) rotate(-20) scale(0.48)" opacity="0.58">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; 3,-9; 0,0" dur="7.2s" repeatCount="indefinite"/>
-        <path d="M-8 14 C4 48, -10 72, 2 104" fill="none" stroke="url(#tentaclePink)" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M8 14 C16 44, -2 68, 10 98" fill="none" stroke="url(#tentacleCyan)" stroke-width="2.0" stroke-linecap="round"/>
-        <path d="M-28 10 C-28 -22, 28 -22, 28 10 C18 16, 8 11, 0 15 C-8 11, -18 16, -28 10 Z" fill="url(#bellPink)" filter="url(#glowSoft)"/>
-      </g>
-    </g>
-
-    <!-- CENTER EDITORIAL TYPOGRAPHY -->
-    <text x="382" y="118" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="400" letter-spacing="8" fill="url(#titlePearl)" filter="url(#glowSoft)">HAN DANG</text>
-    <text x="382" y="152" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="400" letter-spacing="1.8" fill="#c7d6ee">Marketing · Digital Strategy · Interactive Web Lab</text>
-
-    <!-- Subtle Luminous Border -->
-    <rect x="1" y="1" width="898" height="243" rx="17" fill="none" stroke="#64dfdf" stroke-opacity="0.28" stroke-width="1.2"/>
+  <!-- Hạt bụi sao phát sáng lơ lửng -->
+  <g fill="#e0fbfc">
+    <circle cx="95" cy="48" r="1.4" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="220" cy="185" r="1.8" fill="#c77dff" opacity="0.5">
+      <animate attributeName="opacity" values="0.1;0.8;0.1" dur="4.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="310" cy="42" r="1.2" opacity="0.7">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="615" cy="190" r="1.5" fill="#80ffdb" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="830" cy="52" r="1.6" fill="#e0aaff" opacity="0.7">
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="670" cy="45" r="1.1" opacity="0.5">
+      <animate attributeName="opacity" values="0.1;0.7;0.1" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
   </g>
-</svg>
+
+  <!-- ================= SỨA BÊN TRÁI (XANH NGỌC) ================= -->
+  <g transform="translate(135, 82) rotate(-14)">
+    <animateTransform attributeName="transform" type="translate" values="135,82; 138,73; 135,82" dur="5.5s" repeatCount="indefinite"/>
+    
+    <!-- Xúc tu mảnh dài phía sau -->
+    <g fill="none" stroke="url(#tentacleCyan)" stroke-linecap="round">
+      <path d="M-24 10 C-32 45, -18 85, -28 125" stroke-width="1.1">
+        <animate attributeName="d" values="M-24 10 C-32 45, -18 85, -28 125; M-24 10 C-16 45, -34 85, -20 125; M-24 10 C-32 45, -18 85, -28 125" dur="4.8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-12 12 C-20 50, -4 95, -14 140" stroke-width="1.6">
+        <animate attributeName="d" values="M-12 12 C-20 50, -4 95, -14 140; M-12 12 C-4 50, -22 95, -8 140; M-12 12 C-20 50, -4 95, -14 140" dur="5.2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 13 C-8 55, 10 100, 0 148" stroke-width="2.1">
+        <animate attributeName="d" values="M0 13 C-8 55, 10 100, 0 148; M0 13 C10 55, -10 100, 6 148; M0 13 C-8 55, 10 100, 0 148" dur="4.5s" repeatCount="indefinite"/>
+      </path>
+      <path d="M12 12 C4 50, 22 92, 12 135" stroke-width="1.5">
+        <animate attributeName="d" values="M12 12 C4 50, 22 92, 12 135; M12 12 C22 50, 4 92, 18 135; M12 12 C4 50, 22 92, 12 135" dur="5.6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M24 10 C18 42, 32 80, 22 118" stroke-width="1.1">
+        <animate attributeName="d" values="M24 10 C18 42, 32 80, 22 118; M24 10 C32 42, 16 80, 28 118; M24 10 C18 42, 32 80, 22 118" dur="4.9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Dải lụa tua trung tâm xoắn nhẹ -->
+    <path d="M-5 12 Q-12 42 -2 72 T-6 115" fill="none" stroke="#a8ffef" stroke-width="2.6" stroke-opacity="0.55" stroke-linecap="round">
+      <animate attributeName="d" values="M-5 12 Q-12 42 -2 72 T-6 115; M-5 12 Q4 42 -8 72 T0 115; M-5 12 Q-12 42 -2 72 T-6 115" dur="4.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M5 12 Q12 40 2 70 T6 112" fill="none" stroke="#e0aaff" stroke-width="2.4" stroke-opacity="0.5" stroke-linecap="round">
+      <animate attributeName="d" values="M5 12 Q12 40 2 70 T6 112; M5 12 Q-4 40 8 70 T0 112; M5 12 Q12 40 2 70 T6 112" dur="4.6s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Tán dù sứa 3 lớp có diềm sóng -->
+    <g filter="url(#softGlow)">
+      <!-- Lớp ngoài cùng -->
+      <path d="M-34 8 C-36 -28, 36 -28, 34 8 C26 14, 18 6, 10 11 C4 14, -4 14, -10 11 C-18 6, -26 14, -34 8 Z" fill="url(#cyanBell)" stroke="#80ffdb" stroke-width="1.2" stroke-opacity="0.8"/>
+      <!-- Lớp lồng bên trong -->
+      <path d="M-23 5 C-24 -18, 24 -18, 23 5 C15 9, -15 9, -23 5 Z" fill="#ffffff" fill-opacity="0.22"/>
+      <!-- Nhân phát sáng đỉnh dù -->
+      <ellipse cx="0" cy="-8" rx="12" ry="6" fill="#ffffff" fill-opacity="0.55"/>
+    </g>
+  </g>
+
+  <!-- ================= SỨA LỚN BÊN PHẢI (XANH NGỌC PHA TÍM) ================= -->
+  <g transform="translate(740, 74) rotate(12)">
+    <animateTransform attributeName="transform" type="translate" values="740,74; 736,64; 740,74" dur="6s" repeatCount="indefinite"/>
+    
+    <!-- Xúc tu mảnh dài -->
+    <g fill="none" stroke="url(#tentacleCyan)" stroke-linecap="round">
+      <path d="M-30 12 C-42 52, -22 100, -34 150" stroke-width="1.2">
+        <animate attributeName="d" values="M-30 12 C-42 52, -22 100, -34 150; M-30 12 C-20 52, -42 100, -24 150; M-30 12 C-42 52, -22 100, -34 150" dur="5.4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-16 14 C-26 60, -6 112, -18 165" stroke-width="1.8">
+        <animate attributeName="d" values="M-16 14 C-26 60, -6 112, -18 165; M-16 14 C-6 60, -28 112, -10 165; M-16 14 C-26 60, -6 112, -18 165" dur="4.9s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 15 C-10 65, 12 118, 0 175" stroke-width="2.3">
+        <animate attributeName="d" values="M0 15 C-10 65, 12 118, 0 175; M0 15 C12 65, -12 118, 8 175; M0 15 C-10 65, 12 118, 0 175" dur="5.1s" repeatCount="indefinite"/>
+      </path>
+      <path d="M16 14 C6 58, 28 108, 16 160" stroke-width="1.7">
+        <animate attributeName="d" values="M16 14 C6 58, 28 108, 16 160; M16 14 C28 58, 6 108, 24 160; M16 14 C6 58, 28 108, 16 160" dur="5.8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M30 12 C20 50, 40 96, 28 145" stroke-width="1.2">
+        <animate attributeName="d" values="M30 12 C20 50, 40 96, 28 145; M30 12 C40 50, 18 96, 36 145; M30 12 C20 50, 40 96, 28 145" dur="4.7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Dải lụa tua trung tâm -->
+    <path d="M-6 14 Q-15 48 -3 84 T-8 135" fill="none" stroke="#80ffdb" stroke-width="3" stroke-opacity="0.55" stroke-linecap="round">
+      <animate attributeName="d" values="M-6 14 Q-15 48 -3 84 T-8 135; M-6 14 Q6 48 -10 84 T0 135; M-6 14 Q-15 48 -3 84 T-8 135" dur="4.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M6 14 Q15 46 3 82 T8 130" fill="none" stroke="#e0aaff" stroke-width="2.8" stroke-opacity="0.55" stroke-linecap="round">
+      <animate attributeName="d" values="M6 14 Q15 46 3 82 T8 130; M6 14 Q-6 46 10 82 T0 130; M6 14 Q15 46 3 82 T8 130" dur="4.9s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Tán dù sứa 3 lớp có diềm sóng -->
+    <g filter="url(#softGlow)">
+      <path d="M-42 10 C-45 -34, 45 -34, 42 10 C32 17, 22 8, 12 14 C5 17, -5 17, -12 14 C-22 8, -32 17, -42 10 Z" fill="url(#cyanBell)" stroke="#9bf6ff" stroke-width="1.3" stroke-opacity="0.85"/>
+      <path d="M-28 6 C-30 -22, 30 -22, 28 6 C18 11, -18 11, -28 6 Z" fill="#e0aaff" fill-opacity="0.28"/>
+      <ellipse cx="0" cy="-10" rx="15" ry="7" fill="#ffffff" fill-opacity="0.6"/>
+    </g>
+  </g>
+
+  <!-- ================= SỨA NHỎ HỒNG TÍM ================= -->
+  <g transform="translate(650, 148) rotate(-8) scale(0.62)">
+    <animateTransform attributeName="transform" type="translate" values="650,148; 652,141; 650,148" dur="4.4s" repeatCount="indefinite"/>
+    <g fill="none" stroke="url(#tentaclePink)" stroke-linecap="round">
+      <path d="M-18 8 C-24 38, -12 72, -20 105" stroke-width="1.4">
+        <animate attributeName="d" values="M-18 8 C-24 38, -12 72, -20 105; M-18 8 C-12 38, -26 72, -14 105; M-18 8 C-24 38, -12 72, -20 105" dur="4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 10 C-8 42, 8 78, 0 115" stroke-width="2">
+        <animate attributeName="d" values="M0 10 C-8 42, 8 78, 0 115; M0 10 C8 42, -8 78, 4 115; M0 10 C-8 42, 8 78, 0 115" dur="3.8s" repeatCount="indefinite"/>
+      </path>
