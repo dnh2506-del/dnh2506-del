@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0914" />
+      <stop offset="52%" stop-color="#141024" />
+      <stop offset="100%" stop-color="#0d0d1a" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2e8f0" />
+      <stop offset="50%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#c4b5fd" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0" />
+      <stop offset="50%" stop-color="#cbd5e1" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0" />
+    </linearGradient>
+    <filter id="auroraBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="44" />
+    </filter>
+    <clipPath id="rounded">
+      <rect width="900" height="240" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <rect width="900" height="240" fill="url(#bg)" />
+
+    
+    <ellipse cx="220" cy="70" rx="230" ry="110" fill="#7c5cbf" opacity="0.24" filter="url(#auroraBlur)">
+      <animate attributeName="cx" values="220;310;220" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="70;110;70" dur="11s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="690" cy="175" rx="250" ry="115" fill="#94a3b8" opacity="0.18" filter="url(#auroraBlur)">
+      <animate attributeName="cx" values="690;590;690" dur="16s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="175;130;175" dur="13s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="470" cy="40" rx="190" ry="90" fill="#a78bfa" opacity="0.16" filter="url(#auroraBlur)">
+      <animate attributeName="cx" values="470;410;470" dur="12s" repeatCount="indefinite" />
+    </ellipse>
+
+    
+    <g fill="#e2e8f0">
+      <circle cx="115" cy="52" r="1.2" opacity="0.55"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="4.2s" repeatCount="indefinite" /></circle>
+      <circle cx="245" cy="188" r="1.0" opacity="0.45"><animate attributeName="opacity" values="0.7;0.15;0.7" dur="5.1s" repeatCount="indefinite" /></circle>
+      <circle cx="775" cy="58" r="1.4" opacity="0.6"><animate attributeName="opacity" values="0.25;0.85;0.25" dur="3.8s" repeatCount="indefinite" /></circle>
+      <circle cx="810" cy="165" r="1.1" opacity="0.4"><animate attributeName="opacity" values="0.65;0.2;0.65" dur="4.9s" repeatCount="indefinite" /></circle>
+      <circle cx="168" cy="142" r="0.9" opacity="0.4" />
+      <circle cx="722" cy="112" r="0.9" opacity="0.5" />
+    </g>
+
+    
+    <path d="M452 40 a11 11 0 1 0 9 17 a8.5 8.5 0 1 1 -9 -17 z" fill="#ddd6fe" opacity="0.85" />
+
+    
+    <text x="450" y="122" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="44" font-weight="400" letter-spacing="11" fill="url(#titleGrad)">HAN DANG</text>
+
+    <rect x="260" y="142" width="380" height="1" fill="url(#lineGrad)" />
+
+    <text x="450" y="172" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="400" letter-spacing="3.8" fill="#b8b2cc">MARKETING  ·  DIGITAL STRATEGY  ·  INTERACTIVE WEB</text>
+    <text x="450" y="198" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#94a3b8" opacity="0.85">Da Nang, Vietnam — Crafting quiet, poetic digital spaces</text>
+
+    
+    <rect x="1" y="1" width="898" height="238" rx="19" fill="none" stroke="#e2e8f0" stroke-opacity="0.14" stroke-width="1" />
+  </g>
+</svg>
