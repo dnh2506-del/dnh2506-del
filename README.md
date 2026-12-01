@@ -47,3 +47,8 @@
   <img src="https://img.shields.io/badge/Canva-1c182b?style=flat&logo=canva&logoColor=c4b5fd" alt="Canva" />
   <img src="https://img.shields.io/badge/SEO_%26_Search_Console-1c182b?style=flat&logo=googlesearchconsole&logoColor=c4b5fd" alt="SEO" />
 </p>
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/dnh2506-del/dnh2506-del/output/github-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</div>
