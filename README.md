@@ -5,7 +5,8 @@
 
   <br/><br/>
 
-  <em>🌊 🪼 ✨</em>
+  🌊 🪼 ✨<br/>
+  <em>Marketer building interactive web labs &amp; 24/7 bots through Vibe Coding.</em>
 
   <br/><br/>
 
