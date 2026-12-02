@@ -1,13 +1,15 @@
 import json
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
-URL = (
-    "https://api.open-meteo.com/v1/forecast"
-    "?latitude=16.0544&longitude=108.2022"
-    "¤t=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,weather_code,wind_speed_10m"
-    "&timezone=Asia%2FHo_Chi_Minh"
-)
+params = urllib.parse.urlencode({
+    "latitude": 16.0544,
+    "longitude": 108.2022,
+    "current": "temperature_2m,relative_humidity_2m,apparent_temperature,is_day,weather_code,wind_speed_10m",
+    "timezone": "Asia/Ho_Chi_Minh",
+})
+URL = "https://api.open-meteo.com/v1/forecast?" + params
 
 def weather_meta(code, is_day):
     if code == 0:
