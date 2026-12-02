@@ -1,0 +1,27 @@
+name: Update Live Da Nang Weather
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-weather:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate weather SVG
+        run: python3 scripts/update_weather.py
+
+      - name: Commit updated weather widget
+        run: |
+          git config user.name "dnh2506-del"
+          git config user.email "dnh2506@gmail.com"
+          git add weather-danang.svg
+          git diff --cached --quiet || git commit -m "🌊 Update live Da Nang weather"
+          git push
