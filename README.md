@@ -38,9 +38,11 @@
   <a href="https://dnh2506-del.github.io/">
     <img src="./card-matrix.svg" width="49%" alt="Không Gian Bí Mật & Mini-Game" />
   </a>
+  <br/>
+  <a href="https://github.com/dnh2506-del/morning-radar">
+    <img src="./card-radar.svg" width="49%" alt="MORNING RADAR — Telegram Bot 24/7" />
+  </a>
 </div>
-
-<br/>
 
 ### ✦ Công Cụ & Kỹ Năng
 
