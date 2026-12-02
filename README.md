@@ -9,7 +9,7 @@
 
   <br/><br/>
 
-  📍 Da Nang, Vietnam  ·  ✉️ <a href="mailto:dnh2506@gmail.com">dnh2506@gmail.com</a>  ·  <img src="https://komarev.com/ghpvc/?username=dnh2506-del&label=views&color=3b6998&style=flat" align="absmiddle" alt="Profile Views" />
+  📍 Da Nang, Vietnam  ·  ✉️ <a href="mailto:dnh2506@gmail.com">dnh2506@gmail.com</a>  ·  <img src="https://komarev.com/ghpvc/?username=dnh2506-del&label=views&color=7c5cbf&style=flat" align="absmiddle" alt="Profile Views" />
 </div>
 
 <br/>
