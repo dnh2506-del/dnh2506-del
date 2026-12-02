@@ -74,7 +74,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 104" width="9
       <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <text x="48" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600" letter-spacing="1.8" fill="#64dfdf">LIVE OCEAN WEATHER · DA NANG, VIETNAM</text>
-    <text x="30" y="64" font-family="Georgia, serif" font-size="22" font-weight="600" fill="#f8fafc">{icon} {desc}</text>
+    <text x="30" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">{icon} {desc}</text>
     <text x="30" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-style="italic" fill="#a8bbd6">{mood}</text>
 
     <!-- Right metrics -->
