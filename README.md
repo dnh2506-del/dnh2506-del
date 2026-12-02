@@ -5,7 +5,7 @@
 
   <br/><br/>
 
-  <em>Chào mừng đến với Không Gian Sáng Tạo của Han Dang — Xây dựng Landing Page & Trải nghiệm Web tương tác · Kết hợp Marketing · Automation · AI Workflow.</em>
+  <em>🌊 🪼 ✨</em>
 
   <br/><br/>
 
