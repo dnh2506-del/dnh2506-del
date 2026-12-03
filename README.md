@@ -33,7 +33,7 @@
     <img src="./card-bluehour.svg" width="49%" alt="BLUE HOUR — Coastal Roastery" />
   </a>
   <br/>
-  <a href="https://dnh2506-del.github.io/go/">
+  <a href="https://goln.pages.dev">
     <img src="./card-shortlink.svg" width="49%" alt="Short Link & QR Studio" />
   </a>
   <a href="https://dnh2506-del.github.io/">
