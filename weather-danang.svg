@@ -34,8 +34,8 @@
     <text x="30" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-style="italic" fill="#a8bbd6">Gió biển mát rượi, không khí vừa vặn cho một ly cà phê.</text>
 
     <text x="866" y="48" text-anchor="end" font-family="Georgia, serif" font-size="38" font-weight="600" fill="#ffffff">25°C</text>
-    <text x="866" y="70" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#c7d6ee">Cảm giác 30°C  ·  Độ ẩm 94%  ·  Gió 2.0 km/h</text>
-    <text x="866" y="88" text-anchor="end" font-family="monospace" font-size="10.5" fill="#7c93b5">Cập nhật tự động: 19:24 · 04/12/2026 (GMT+7)</text>
+    <text x="866" y="70" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#c7d6ee">Cảm giác 31°C  ·  Độ ẩm 93%  ·  Gió 0.9 km/h</text>
+    <text x="866" y="88" text-anchor="end" font-family="monospace" font-size="10.5" fill="#7c93b5">Cập nhật tự động: 22:24 · 04/12/2026 (GMT+7)</text>
 
     <rect x="1" y="1" width="898" height="102" rx="15" fill="none" stroke="url(#wborder)" stroke-width="1.2"/>
   </g>
