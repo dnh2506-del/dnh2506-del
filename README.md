@@ -43,6 +43,13 @@
   <a href="https://github.com/dnh2506-del/morning-radar">
     <img src="./card-radar.svg" width="49%" alt="MORNING RADAR — Telegram Bot 24/7" />
   </a>
+  <a href="https://www.threads.net/@haehaehae.1">
+    <img src="./card-subtext.svg" width="49%" alt="Subtext Studio — Threads Autopilot" />
+  </a>
+  <br/>
+  <a href="https://github.com/dnh2506-del">
+    <img src="./card-inspector.svg" width="49%" alt="Marketer Inspector — Chrome MV3" />
+  </a>
 </div>
 
 ### ✦ Công Cụ & Kỹ Năng
