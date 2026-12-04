@@ -47,7 +47,7 @@
     <img src="./card-subtext.svg" width="49%" alt="Subtext Studio — Threads Autopilot" />
   </a>
   <br/>
-  <a href="https://github.com/dnh2506-del">
+  <a href="https://github.com/dnh2506-del/marketer-inspector">
     <img src="./card-inspector.svg" width="49%" alt="Marketer Inspector — Chrome MV3" />
   </a>
 </div>
