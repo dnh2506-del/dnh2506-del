@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 162" width="420" height="162">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1428" />
+      <stop offset="100%" stop-color="#111d38" />
+    </linearGradient>
+    <linearGradient id="cborder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64dfdf" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#c77dff" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#64dfdf" stop-opacity="0.65" />
+    </linearGradient>
+    <filter id="cardGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect x="6" y="6" width="408" height="150" rx="16" fill="url(#cbg)" />
+  <rect x="6" y="6" width="408" height="150" rx="16" fill="none" stroke="url(#cborder)" stroke-width="1.3" filter="url(#cardGlow)" />
+  <g transform="translate(22, 25)" fill="none" stroke="#64dfdf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9.5" cy="9.5" r="7.5" stroke-opacity="0.45" />
+    <circle cx="9.5" cy="9.5" r="4" stroke-opacity="0.8" />
+    <line x1="9.5" y1="9.5" x2="15" y2="4" />
+    <circle cx="9.5" cy="9.5" r="1.4" fill="#64dfdf" stroke="none" />
+  </g>
+  <text x="50" y="40" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Threads Hunter (Automation)</text>
+  <text x="392" y="38" text-anchor="end" font-family="-apple-system, sans-serif" font-size="14" fill="#64dfdf" opacity="0.85">↗</text>
+  <text x="22" y="70" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" fill="#b4c4dc">Bot Playwright tự săn bài viral &amp; nỗi đau theo từ khóa,</text>
+  <text x="22" y="90" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12" fill="#b4c4dc">quản lý qua Web Dashboard, xuất CSV và gửi Telegram.</text>
+  <rect x="22" y="114" width="118" height="24" rx="12" fill="#0d1b33" stroke="#64dfdf" stroke-opacity="0.4" stroke-width="1" /><text x="81.0" y="130" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="10.5" font-weight="500" fill="#dbeafe">Python · Playwright</text><rect x="148" y="114" width="84" height="24" rx="12" fill="#0d1b33" stroke="#64dfdf" stroke-opacity="0.4" stroke-width="1" /><text x="190.0" y="130" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="10.5" font-weight="500" fill="#dbeafe">FastAPI</text><rect x="240" y="114" width="82" height="24" rx="12" fill="#0d1b33" stroke="#64dfdf" stroke-opacity="0.4" stroke-width="1" /><text x="281.0" y="130" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="10.5" font-weight="500" fill="#dbeafe">SQLite</text>
+</svg>
