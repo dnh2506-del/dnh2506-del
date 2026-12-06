@@ -50,6 +50,9 @@
   <a href="https://github.com/dnh2506-del/marketer-inspector">
     <img src="./card-inspector.svg" width="49%" alt="Marketer Inspector — Chrome MV3" />
   </a>
+  <a href="https://github.com/dnh2506-del/threads-hunter">
+    <img src="./card-hunter.svg" width="49%" alt="Threads Hunter" />
+  </a>
 </div>
 
 ### ✦ Công Cụ & Kỹ Năng
