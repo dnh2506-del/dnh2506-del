@@ -51,7 +51,7 @@
     <img src="./card-inspector.svg" width="49%" alt="Marketer Inspector — Chrome MV3" />
   </a>
   <a href="https://github.com/dnh2506-del/threads-hunter">
-    <img src="./card-hunter.svg" width="49%" alt="Threads Hunter" />
+    <img src="./card-hunter.svg" width="49%" alt="Threads Hunter - AI Command Center (6 module): CEO AI (điều phối Native Function Calling Gemini -> Groq), săn trend Threads &amp; TikTok, Video Studio (AI Motion &amp; Auto-Edit FFmpeg), QA Web Auditor (chống SSRF + AI Vision), và Docs AI (bóc tách PDF/Ảnh/XML hóa đơn ra Excel .xlsx) - FastAPI, Playwright, Groq, Gemini, FFmpeg" />
   </a>
 </div>
 
